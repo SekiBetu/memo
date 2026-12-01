@@ -98,6 +98,8 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [快看漫画](https://www.kkmh.com/webs/download)
 
+- 真果鉴
+
 ## 视频直播
 
 - [哔哩哔哩](https://app.bilibili.com/)
