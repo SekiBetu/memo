@@ -454,78 +454,6 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 ```
 
 </details>
-<details><summary>IntelliJ IDEA设置备忘录</summary>
-
-```shell
-【IntelliJ IDEA启动参数】
-文件目录：~\JetBrains\IntelliJIDEA\bin\idea64.exe.vmoptions
--Xms2048m
--Xmx2048m
--XX:ReservedCodeCacheSize=1024m
-【皮肤设置】
-Appearance & Behavior —— Appearance —— Theme：One Dark vivid
-【启动IDEA时不自动打开项目】
-Appearance & Behavior —— System Settings —— × Reopen last project on startup
-【代理设置】
-Appearance & Behavior —— System Settings —— HTTP Proxy —— Manual proxy configuration —— √ HTTP ; Host name：127.0.0.1 ; Port number：2081
-【滚轮修改字体大小】
-Editor —— General —— √ Change font size(Zoom) with Ctrl+Mouse Wheel
-Editor —— General —— Scrolling —— √ Enable smooth scrolling (default on 2021.1.2) —— Move caret, minimize editor scrolling
-【自动导包】[项目设置]
-Editor —— General —— Auto Import —— Insert imports on paste：Always (default on 2021.1.2) ; √ Add Unambiguous imports on the fly ; √ Optimize imports on the fly
-【设置行号显示】
-Editor —— General —— Appearance —— √ Show line numbers (default on 2021.1.2) ; √ Show method separators
-【忽略大小写】
-Editor —— General —— Code Completion —— × Match case
-【取消单行显示标签页】
-Editor —— General —— Editor Tabs —— Show tabs in Multiple rows —— √ Show pinned tabs in a separate row
-【悬浮提示】
-Editor —— Code Editing —— √ Show quick documentation on mouse move (default on 2021.1.2)
-【字体】
-Editor —— Font —— Font: JetBrains Mono —— Size: 13 —— Line height: 1.2 (default on 2021.1.2)
-Editor —— Font —— Fallback font：Sarasa Mono Slab SC
-【自动换行】
-Editor —— Code Style —— √ Wrap on typing
-Editor —— Code Style —— Java —— Wrapping and Braces —— √ Ensure right margin is not exceeded
-【单行注释斜杠跟着代码】
-Editor —— Code Style —— Java —— Code Generation —— × Line comment at first column ; √ Add a space at comment start
-【项目文件编码】[项目设置]
-Editor —— File Encodings —— Global Encoding: UTF-8 ; Project Encoding: UTF-8 ; Default encoding for properties files: UTF-8 ; √ Transparent native-to-ascii conversion
-【插件列表】
-Plugins —— Lombok ; One Dark theme ; Rainbow Brackets ; Translation ; Maven Helper ; RestfulTool ; MybatisX ;
-【自动编译项目】[项目设置]
-Build, Execution, Deployment —— Compiler —— √ Build project automatically
-【增加堆内存】[项目设置]
-Build, Execution, Deployment —— Compiler —— Build process heap size(Mbytes): 2048
-【翻译设置】
-Tools —— Translation —— 常规 —— √ 使用translate.google.com ; —— 字体 —— 主要字体: Sarasa Mono Slab SC ; 音标字体: Sarasa Mono Slab SC
-```
-
-```shell
-Code Style(schemes)
-CodeInsight, DefaultFont, Editor, Error highlighting
-Default Project[项目设置]
-Editor Colors
-General
-HTTP Proxy
-KotlinCodeInsightSettings
-Settings
-UI Settings
-
-codestyles
-- Default.xml
-options
-- colors.scheme.xml
-- editor.codeinsight.xml
-- editor.xml
-- ide.general.xml
-- project.default.xml[项目设置]
-- proxy.settings.xml
-- ui.lnf.xml
-- yiiguxing.translation.xml
-```
-
-</details>
 
 ## Useful Websites
 
@@ -549,7 +477,7 @@ options
 - [搜狗输入法](https://pinyin.sogou.com/)
 - [7-Zip](https://www.7-zip.org/)、[NanaZip](https://github.com/M2Team/NanaZip/releases)
 - [Chrome](https://www.google.com/intl/zh-CN/chrome/browser/thankyou.html?platform=win64&standalone=1&statcb=1&installdataindex=defaultbrowser)、[Edge](https://www.microsoft.com/zh-cn/edge/download?form=MA13FJ)
-- [Visual Studio Code](https://code.visualstudio.com/)、[Winc](https://github.com/DEEIX-AI/Winc/releases)
+- [Winc](https://github.com/DEEIX-AI/Winc/releases)、~~[Visual Studio Code](https://code.visualstudio.com/)~~
 - [火绒](https://www.huorong.cn/person5.html)
 - [Logitech G HUB](https://support.logi.com/hc/zh-cn/articles/360025298133)
 - [Driver Booster](https://www.423down.com/10421.html)
@@ -585,7 +513,7 @@ options
 
 ## Software List(Optional)
 
-- ~~[Adobe software series](https://weibo.com/1112829033)~~、~~[PhotoCraft](https://github.com/storytold/photocraft/releases)~~、[Photon Studio](https://tenzen.studio/photon/)
+- [Photon Studio](https://tenzen.studio/photon/)、~~[Adobe software series](https://weibo.com/1112829033)~~、~~[PhotoCraft](https://github.com/storytold/photocraft/releases)~~
 - [aria2](https://github.com/aria2/aria2/releases)
 - [WinSW](https://github.com/winsw/winsw/releases)
 - [Office Tool Plus](https://github.com/YerongAI/Office-Tool/releases)
@@ -596,11 +524,10 @@ options
 - [Open Broadcaster Software](https://obsproject.com/download)
 - [drawio](https://github.com/jgraph/drawio)
 - [VMware Workstation](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro&freeDownloads=true)
-- ~~[SteamAchievementManager](https://github.com/gibbed/SteamAchievementManager/releases)~~、[SAM-HC](https://github.com/pfrancug/SAM-HC/releases)
+- [SAM-HC](https://github.com/pfrancug/SAM-HC/releases)、~~[SteamAchievementManager](https://github.com/gibbed/SteamAchievementManager/releases)~~
 - [NatTypeTester](https://github.com/HMBSbige/NatTypeTester/releases)
 - [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit/releases)
 - [Audacity](https://github.com/audacity/audacity/releases)
-- [uTools](https://www.u-tools.cn/download/)
 - [Sysinternals](https://learn.microsoft.com/zh-cn/sysinternals/downloads/)
 - [ICAT](https://www.nvidia.cn/geforce/technologies/icat/)
 
@@ -620,8 +547,7 @@ options
 
 - [Temurin](https://adoptium.net/zh-CN/temurin/releases/?os=windows&arch=x64&package=jdk&version=21)
 - [Windows Terminal](https://github.com/microsoft/terminal/releases)
-- ~~[Tabby](https://github.com/Eugeny/tabby/releases)~~、[Motty](https://github.com/t8y2/motty/releases)
-- [IntelliJ IDEA](https://www.jetbrains.com/idea/download/#section=windows)、[patch](https://3.jetbra.in)
+- [Motty](https://github.com/t8y2/motty/releases)
 - [git](https://github.com/git-for-windows/git/releases)
 - [jadx](https://github.com/skylot/jadx/releases)、[rea](https://github.com/morluto/rea)
 - [Node.js](https://nodejs.org/zh-cn/download/)
@@ -630,7 +556,7 @@ options
 - [MySQL](https://dev.mysql.com/downloads/windows/installer/5.7.html)
 - [PowerShell](https://github.com/PowerShell/PowerShell/releases)
 - [MinGW-W64](https://github.com/niXman/mingw-builds-binaries/releases)
-- ~~[DBeaver](https://dbeaver.io/download/)~~、~~[Navicat Premium Lite](https://www.navicat.com.cn/products/navicat-premium-lite)~~、[DBX](https://github.com/t8y2/dbx/releases)
+- [DBX](https://github.com/t8y2/dbx/releases)、~~[DBeaver](https://dbeaver.io/download/)~~、~~[Navicat Premium Lite](https://www.navicat.com.cn/products/navicat-premium-lite)~~
 - [Wireshark](https://www.wireshark.org/#download)
 - [ProxyPin](https://github.com/wanghongenpin/proxypin)、~~[mitmproxy(pip)](https://github.com/mitmproxy/mitmproxy) `pip3 install --upgrade git+https://github.com/mitmproxy/mitmproxy.git` ~~、~~[Fiddler Classic](https://www.telerik.com/download/fiddler)~~、~~[Reqable](https://reqable.com/en-US/download/)~~
 - [Npcap](https://npcap.com/#download)
@@ -650,7 +576,7 @@ options
 - [Keil uVision 5](https://www.keil.com/update/rvmdk.asp)
 - [Arm Compiler 5](https://developer.arm.com/downloads/view/ACOMP5)
 - [J-Link](https://www.segger.com/downloads/jlink/)、[patch](https://forum.anfulai.cn/forum.php?mod=viewthread&tid=131954&extra=page%3D1)
-- ~~[PulseView](https://github.com/sigrokproject/pulseview/releases)~~、[Saleae Logic 2](https://www.saleae.com/zh-hans/pages/downloads)
+- [Saleae Logic 2](https://www.saleae.com/zh-hans/pages/downloads)、~~[PulseView](https://github.com/sigrokproject/pulseview/releases)~~
 - [Bambu Studio](https://bambulab.cn/zh-cn/download/studio)
 
 #### 各类芯片烧录软件、串口驱动、串口调试软件、Keil支持包
@@ -676,10 +602,8 @@ options
 - [新唐](https://www.nuvoton.com/tool-and-software/software-tool/programmer-tool/)
 - [英飞凌](https://softwaretools.infineon.com/tools/com.ifx.tb.tool.infineonmemtool)
 - [正点原子](http://www.openedv.com/docs/tool/programmer/p100V2.html)
-
 - [中微(含支持包)](https://www.mcu.com.cn/support-software.html)
 - [中颖(含支持包)](https://www.sinowealth.com/seach?type_id=68&a_v_type=1)
-
 - [Keil支持包](https://www.keil.arm.com/devices/)
 - [STM32F103C8(STM32F1xx_DFP)](https://www.keil.arm.com/packs/stm32f1xx_dfp-keil/boards/)
 - [STM32F103C8(标准库)](https://www.st.com/en/embedded-software/stsw-stm32054.html)
@@ -736,8 +660,6 @@ options
 #### Not Using
 
 - ~~[FeHelper](https://github.com/zxlie/FeHelper)~~
-- ~~[FireShot](https://chromewebstore.google.com/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg)~~
-- ~~[WebRTC Leak Prevent](https://github.com/aghorler/WebRTC-Leak-Prevent)~~
 
 <details><summary>字体及美化</summary>
 
