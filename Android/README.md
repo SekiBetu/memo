@@ -250,33 +250,19 @@ https://arena.ai/leaderboard/text
 
 https://www.superclueai.com/homepage
 
+https://modeldial.com/
+
 https://parallax.zzz.sd/
 
-https://agi.safe.ai/
-
-热门AI锐评：
-
-【最强】Claude ⭐⭐⭐
-
-【性价比与开源之王】DeepSeek ⭐⭐⭐
-
-【性价比】ChatGPT ⭐⭐
-
-【不上不下卡在这了】GLM ⭐
-
-【早期开源之王/阿里生态】千问 ❤️❤️
-
-【知识检索/Google生态】Gemini ❤️
-
-【昙花一现】Kimi ⏳⏳
-
-【有待观察】Grok ⏳
-
-【知识检索/抖音生态】豆包 👧
+https://llm2014.github.io/llm_benchmark/
 
 - [RikkaHub](https://github.com/rikkahub/rikkahub/releases)
 
-- [即梦AI](https://jimeng.jianying.com/)
+- [Google AI Studio](https://aistudio.google.com/prompts/new_chat)
+
+- [DeepSeek](https://chat.deepseek.com/)
+
+- ~~[即梦AI](https://jimeng.jianying.com/)~~
 
 ## 外卖
 
