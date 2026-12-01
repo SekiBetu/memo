@@ -491,13 +491,13 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [WPS](https://www.wps.cn/) 配置里关闭在线资源和功能推荐
 - [QQ](https://im.qq.com/pcqq/index.shtml)
 - [Steam](https://store.steampowered.com/about/)
-- [HandBrake](https://github.com/HandBrake/HandBrake/releases)、[格式工厂(FormatFactory)](https://www.423down.com/1072.html)
-- [Shotcut](https://github.com/mltframework/shotcut/releases)、[FilmCraft](https://github.com/storytold/filmcraft/releases)
+- [HandBrake](https://github.com/HandBrake/HandBrake/releases)、~~[格式工厂(FormatFactory)](https://www.423down.com/1072.html)~~
+- [Shotcut](https://github.com/mltframework/shotcut/releases)、~~[FilmCraft](https://github.com/storytold/filmcraft/releases)~~
 - [网易云音乐](https://music.163.com/#/download)
 - [计算器](https://www.microsoft.com/en-us/p/windows-calculator/9wzdncrfhvn5)
 - [FFmpeg](https://github.com/BtbN/FFmpeg-Builds/releases)
 - [N_m3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE)
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases) `pip3 install --upgrade git+https://github.com/yt-dlp/yt-dlp.git` 、[Streamlink(pip)](https://github.com/streamlink/streamlink/releases) `pip3 install --upgrade git+https://github.com/streamlink/streamlink.git`
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases) `pip3 install --upgrade git+https://github.com/yt-dlp/yt-dlp.git` 、~~[Streamlink(pip)](https://github.com/streamlink/streamlink/releases) `pip3 install --upgrade git+https://github.com/streamlink/streamlink.git`~~
 - [PixPin](https://pixpinapp.com/)
 - [MPV](https://github.com/hooke007/MPV_lazy)
 - [ImageGlass](https://github.com/d2phap/ImageGlass/releases)
