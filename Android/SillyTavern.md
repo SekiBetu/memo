@@ -106,7 +106,7 @@ DeepSeek-V4.1-Flash
 
 酒馆预设
 ```
-https://discord.com/channels/1134557553011998840/1402584661208858635 小猫之神(Gemini)
+https://discord.com/channels/1134557553011998840/1402584661208858635 小猫之神·喵赛亚(Gemini)
 https://discord.com/channels/1134557553011998840/1497544939544772609 梦鲸思客(DeepSeek)
 ```
 
