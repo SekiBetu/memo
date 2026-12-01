@@ -260,7 +260,7 @@ https://llm2014.github.io/llm_benchmark/
 
 - [DSH Go](https://github.com/ccch1mneyyy/dsh-Go/releases)
 
-- [RikkaHub](https://github.com/rikkahub/rikkahub/releases)
+- [RikkaHub](https://github.com/rikkahub/rikkahub/releases)、~~[Kelivo](https://github.com/Chevey339/kelivo/releases)~~
 
 - [Google AI Studio](https://aistudio.google.com/prompts/new_chat)
 
