@@ -246,6 +246,8 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [KsuWebUI](https://github.com/adivenxnataly/KsuWebUI/releases) 仅还原挂载、使用匿名内存、使用Zygisk Next链接器(实验性)
 
+- [Tweak-Alpha](https://github.com/lumkit/Tweak-Alpha) 澎湃OS4新系统要求Super分区容量过高，需要扩容或者开机状态下更新系统，第三方recovery宣告死亡
+
 ## AI
 
 https://arena.ai/leaderboard/text
