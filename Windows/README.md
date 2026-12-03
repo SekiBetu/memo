@@ -498,7 +498,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [FFmpeg](https://github.com/BtbN/FFmpeg-Builds/releases)
 - [N_m3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE)
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases) `pip3 install --upgrade git+https://github.com/yt-dlp/yt-dlp.git` 、~~[Streamlink(pip)](https://github.com/streamlink/streamlink/releases) `pip3 install --upgrade git+https://github.com/streamlink/streamlink.git`~~
-- [PixPin](https://pixpinapp.com/)
+- [PixPin](https://pixpinapp.com/)、[Snow Shot](https://github.com/mg-chao/snow-shot/releases)、~~[AirSnip](https://github.com/bd-dxg/airsnip/releases)~~
 - [MPV](https://github.com/hooke007/MPV_lazy)
 - [ImageGlass](https://github.com/d2phap/ImageGlass/releases)
 - [百度云](http://pan.baidu.com/download)
