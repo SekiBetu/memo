@@ -371,7 +371,7 @@ s2k-count 65011712
 <details><summary>SSH密钥生成</summary>
 
 ```shell
-ssh-keygen -t ed25519/mldsa44-ed25519 -C "your_email@example.com"
+ssh-keygen [-t ed25519 | mldsa44-ed25519] -C "your_email@example.com"
 ```
 
 </details>
