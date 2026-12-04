@@ -591,7 +591,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [FlyMcu(ISP)](http://www.mcuisp.com/)
 - [AiCube-ISP](https://www.stcai.com/gjrj)
 - [比亚迪](https://www.bydmicro.com/cn/IC.html)
-- [SuperCom](https://github.com/SuperStudio/SuperCom/releases)
+- [SuperCom](https://github.com/SuperStudio/SuperCom/releases)、[QCCOM](https://github.com/zenghi/QccomM)
 - [D2XX](https://ftdichip.com/drivers/d2xx-drivers/)
 - [CH340(沁恒微)](https://www.wch.cn/downloads/category/67.html)
 - [CP210x](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers)
