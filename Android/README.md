@@ -252,6 +252,8 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [时光荚](https://timepod.yowal.cn/)
 
+- [TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner/releases)
+
 ## AI
 
 https://arena.ai/leaderboard/text
