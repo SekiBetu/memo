@@ -488,7 +488,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer/releases)
 - [OpenHashTab](https://github.com/namazso/OpenHashTab/releases)
 - [Everything](https://www.voidtools.com/zh-cn/downloads/)
-- [WPS](https://www.wps.cn/) 配置里关闭在线资源和功能推荐
+- [WPS](https://www.wps.cn/) `配置里关闭在线资源和功能推荐`
 - [QQ](https://im.qq.com/pcqq/index.shtml)
 - [Steam](https://store.steampowered.com/about/)
 - [HandBrake](https://github.com/HandBrake/HandBrake/releases)、~~[格式工厂(FormatFactory)](https://www.423down.com/1072.html)~~
@@ -532,6 +532,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [ICAT](https://www.nvidia.cn/geforce/technologies/icat/)
 - [Craft Anything](https://github.com/storytold/craft-anything)
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy/releases)
+- [Tools3000](https://github.com/yuan278501381/Tools3000/releases) `鼠标跟随录制插件很好用`
 
 #### Device Information
 
@@ -601,7 +602,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [HOLTEK(合泰)](https://www.holtek.com.cn/page/programmer_list/p_32)
 - [LuaTools(合宙)](https://docs.openluat.com/common/Luatools/)
 - [Air780E固件](https://docs.openluat.com/air780e/at/firmware/)
-- CACHIP_TOOL(锦锐/航顺供应商提供，无公开下载渠道)
+- CACHIP_TOOL `锦锐/航顺供应商提供，无公开下载渠道`
 - [稀微](https://www.rx-prog.com/my-account)
 - [新唐](https://www.nuvoton.com/tool-and-software/software-tool/programmer-tool/)
 - [英飞凌](https://softwaretools.infineon.com/tools/com.ifx.tb.tool.infineonmemtool)
