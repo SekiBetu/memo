@@ -533,6 +533,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Craft Anything](https://github.com/storytold/craft-anything)
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy/releases)
 - [Tools3000](https://github.com/yuan278501381/Tools3000/releases) `鼠标跟随录制插件很好用`
+- [什锦铺](https://github.com/ch6vip/novel-sound)
 
 #### Device Information
 
