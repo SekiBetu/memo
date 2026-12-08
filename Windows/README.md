@@ -552,7 +552,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [OpenIDEA](https://github.com/l0ng-ai/openidea/releases)
 - [Temurin](https://adoptium.net/zh-CN/temurin/releases/?os=windows&arch=x64&package=jdk&version=21)
 - [Windows Terminal](https://github.com/microsoft/terminal/releases)
-- [Motty](https://github.com/t8y2/motty/releases)
+- [NyaTerm](https://github.com/nyakang/nyaterm/releases)、[Motty](https://github.com/t8y2/motty/releases)
 - [git](https://github.com/git-for-windows/git/releases)
 - [jadx](https://github.com/skylot/jadx/releases)、[rea](https://github.com/morluto/rea)
 - [Node.js](https://nodejs.org/zh-cn/download/)
