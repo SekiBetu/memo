@@ -536,6 +536,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [什锦铺](https://github.com/ch6vip/novel-sound)
 - [Arke](https://github.com/Koimsurai/Arke/releases)
 - [Argus](https://github.com/Ray-lea/Argus/releases)
+  [ZeroHook](https://github.com/GS-ZeroHook/ZeroHook/releases)
 
 #### Device Information
 
