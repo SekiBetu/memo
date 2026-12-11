@@ -102,6 +102,8 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - 真果鉴
 
+- [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park/releases)
+
 ## 视频直播
 
 - [哔哩哔哩](https://app.bilibili.com/)
