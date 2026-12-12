@@ -434,4 +434,4 @@ https://llm2014.github.io/llm_benchmark/
 
 - [Nightmare Mobile](https://github.com/AbrahamPaulJ/nightmare-mobile/releases)
 
-- Kroma
+- ~~Kroma~~
