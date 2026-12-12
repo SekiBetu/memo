@@ -316,8 +316,6 @@ https://llm2014.github.io/llm_benchmark/
 
 - [UU远程](https://uuyc.163.com/)
 
-- [UU加速器](https://uu.163.com/)
-
 ## 即时通信
 
 - [QQ](https://im.qq.com/download)
