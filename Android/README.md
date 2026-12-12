@@ -426,10 +426,10 @@ https://llm2014.github.io/llm_benchmark/
 
 - [Termux](https://github.com/termux/termux-app/releases)
 
-- [npuforge](https://github.com/AbrahamPaulJ/npuforge/releases)
+- [npuforge](https://github.com/AbrahamPaulJ/npuforge/releases)、Animaforge
 
 - TurnipDream、~~[Local Dream](https://github.com/xororz/local-dream/releases)~~
 
 - [HexAnima](https://github.com/zhanghaiqing123/hexanima/releases)
 
-- ~~[Nightmare Mobile](https://github.com/AbrahamPaulJ/nightmare-mobile/releases)~~
+- [Nightmare Mobile](https://github.com/AbrahamPaulJ/nightmare-mobile/releases)
