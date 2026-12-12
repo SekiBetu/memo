@@ -433,3 +433,5 @@ https://llm2014.github.io/llm_benchmark/
 - [HexAnima](https://github.com/zhanghaiqing123/hexanima/releases)
 
 - [Nightmare Mobile](https://github.com/AbrahamPaulJ/nightmare-mobile/releases)
+
+- Kroma
