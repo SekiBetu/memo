@@ -230,9 +230,13 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [【Magisk Module】LSPosed](https://github.com/LSPosed/LSPosed/releases)
 
-- ~~[【LSPosed Module】CorePatch](https://github.com/LSPosed/CorePatch/releases)~~
+- [【LSPosed Module】CorePatch](https://github.com/LSPosed/CorePatch/releases)
 
 - [【LSPosed Module】Enable Screenshot](https://github.com/LSPosed/DisableFlagSecure/releases)
+
+- [【LSPosed Module】修复澎湃系统通行密钥](https://github.com/Xposed-Modules-Repo/io.github.howard20181.hyperpasskey/releases)
+
+- [【LSPosed Module】抖音视频保存](https://github.com/Xposed-Modules-Repo/io.github.nku100.douyinsave/releases)
 
 - ~~[【LSPosed Module】SSL KiLLER](https://github.com/Xposed-Modules-Repo/com.simo.ssl.killer)~~
 
@@ -253,16 +257,6 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 - [TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner/releases)
 
 ## AI
-
-https://arena.ai/leaderboard/text
-
-https://www.superclueai.com/homepage
-
-https://modeldial.com/
-
-https://parallax.zzz.sd/
-
-https://llm2014.github.io/llm_benchmark/
 
 - [DSH Go](https://github.com/ccch1mneyyy/dsh-Go/releases)
 
@@ -291,8 +285,6 @@ https://llm2014.github.io/llm_benchmark/
 ## 工具
 
 - [ZArchiver Pro](https://www.423down.com/6027.html)
-
-- ~~[DeepL](https://play.google.com/store/apps/details?id=com.deepl.mobiletranslator)~~
 
 - [Next Player](https://github.com/anilbeesetti/nextplayer/releases)
 
