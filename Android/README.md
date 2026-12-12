@@ -428,8 +428,8 @@ https://llm2014.github.io/llm_benchmark/
 
 - [npuforge](https://github.com/AbrahamPaulJ/npuforge/releases)
 
-- TurnipDream、[Local Dream](https://github.com/xororz/local-dream/releases)
+- TurnipDream、~~[Local Dream](https://github.com/xororz/local-dream/releases)~~
 
 - [HexAnima](https://github.com/zhanghaiqing123/hexanima/releases)
 
-- [Nightmare Mobile](https://github.com/AbrahamPaulJ/nightmare-mobile/releases)
+- ~~[Nightmare Mobile](https://github.com/AbrahamPaulJ/nightmare-mobile/releases)~~
