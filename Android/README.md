@@ -88,9 +88,7 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [哔咔漫画](https://www.picacomic.com/)
 
-- [Termux](https://github.com/termux/termux-app/releases)、~~[ST-android](https://github.com/Sanitised/ST-android/releases)~~
-
-- [Local Dream](https://github.com/xororz/local-dream/releases)
+- 真果鉴
 
 - [阅读](https://github.com/HapeLee/legado-with-MD3/releases)
 
@@ -100,7 +98,7 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [快看漫画](https://www.kkmh.com/webs/download)
 
-- 真果鉴
+- [什锦铺](https://github.com/ch6vip/novel-sound)
 
 - [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park/releases)
 
@@ -423,3 +421,15 @@ https://llm2014.github.io/llm_benchmark/
 - [声级计](https://play.google.com/store/apps/details?id=com.ktwapps.soundmeter)
 
 - [红宝书](https://github.com/ceasarXuu/Hongbaoshu/releases)
+
+## SillyTarven
+
+- [Termux](https://github.com/termux/termux-app/releases)
+
+- [npuforge](https://github.com/AbrahamPaulJ/npuforge/releases)
+
+- TurnipDream、[Local Dream](https://github.com/xororz/local-dream/releases)
+
+- [HexAnima](https://github.com/zhanghaiqing123/hexanima/releases)
+
+- [Nightmare Mobile](https://github.com/AbrahamPaulJ/nightmare-mobile/releases)
