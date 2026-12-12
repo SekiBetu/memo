@@ -358,7 +358,7 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [米家](https://g.home.mi.com/views/download-mihome.html)
 
-- 密码
+- 密码管理
 
 ## 无分组
 
