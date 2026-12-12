@@ -136,8 +136,6 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [异环](https://yh.wanmei.com/)
 
-- [Last War](https://www.lastwar.com/)
-
 - [Steam](https://play.google.com/store/apps/details?id=com.valvesoftware.android.steam.community)
 
 - [完美世界电竞](https://app.pwesports.cn/)
