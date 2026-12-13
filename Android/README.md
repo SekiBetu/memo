@@ -162,8 +162,6 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [X(Twitter)](https://play.google.com/store/apps/details?id=com.twitter.android)
 
-- [Github](https://github.com/mobile)
-
 - [微博](https://c.weibo.cn/)
 
 - [Instagram](https://play.google.com/store/apps/details?id=com.instagram.android)
