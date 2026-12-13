@@ -173,6 +173,9 @@ git config --global core.pager "git-split-diffs --color | less -RFX"
 git config --global user.signingkey <密钥ID>
 git config --global commit.gpgsign true
 git config --global tag.forcesignannotated true
+
+# 默认editor改winc
+git config --global core.editor "winc --wait"
 ```
 
 </details>
