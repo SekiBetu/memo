@@ -490,6 +490,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Intel Wi-Fi Drivers](https://www.intel.cn/content/www/cn/zh/download/19351/windows-10-and-windows-11-wi-fi-drivers-for-intel-wireless-adapters.html)、[Intel Wireless Bluetooth](https://www.intel.cn/content/www/cn/zh/download/18649/intel-wireless-bluetooth-for-windows-10-and-windows-11.html)
 - [DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer/releases)
 - [OpenHashTab](https://github.com/namazso/OpenHashTab/releases)
+- [Everything](https://www.voidtools.com/zh-cn/downloads/)
 - [WPS](https://www.wps.cn/) `配置里关闭在线资源和功能推荐`
 - [QQ](https://im.qq.com/pcqq/index.shtml)
 - [Steam](https://store.steampowered.com/about/)
@@ -517,7 +518,6 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 
 ## Software List(Optional)
 
-- [Everything](https://www.voidtools.com/zh-cn/downloads/)
 - [Photon Studio](https://tenzen.studio/photon/)、~~[Adobe software series](https://weibo.com/1112829033)~~、~~[PhotoCraft](https://github.com/storytold/photocraft/releases)~~
 - [aria2](https://github.com/aria2/aria2/releases)
 - [WinSW](https://github.com/winsw/winsw/releases)
