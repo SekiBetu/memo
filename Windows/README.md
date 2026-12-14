@@ -647,6 +647,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Bitwarden](https://chromewebstore.google.com/detail/bitwarden-free-password-m/nngceckbapebfimnlniiiahkandclblb)
 - [Adguard](https://adguard.com/en/adguard-browser-extension/overview.html)
 - [SingleFile](https://github.com/gildas-lormeau/SingleFile)
+- [Stylus](https://github.com/openstyles/stylus)、[Github-Dark](https://github.com/StylishThemes/Github-Dark)
 - [EditThisCookie](https://github.com/YoeriW/Edit-This-Cookie)
 - [Dark Reader](https://github.com/darkreader/darkreader/releases)
 - [cat-catch](https://github.com/xifangczy/cat-catch)
@@ -671,7 +672,6 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 #### Not Using
 
 - ~~[FeHelper](https://github.com/zxlie/FeHelper)~~
-- ~~[Stylus](https://github.com/openstyles/stylus)~~
 
 <details><summary>字体及美化</summary>
 
