@@ -490,7 +490,6 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Intel Wi-Fi Drivers](https://www.intel.cn/content/www/cn/zh/download/19351/windows-10-and-windows-11-wi-fi-drivers-for-intel-wireless-adapters.html)、[Intel Wireless Bluetooth](https://www.intel.cn/content/www/cn/zh/download/18649/intel-wireless-bluetooth-for-windows-10-and-windows-11.html)
 - [DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer/releases)
 - [OpenHashTab](https://github.com/namazso/OpenHashTab/releases)
-- [Everything](https://www.voidtools.com/zh-cn/downloads/)
 - [WPS](https://www.wps.cn/) `配置里关闭在线资源和功能推荐`
 - [QQ](https://im.qq.com/pcqq/index.shtml)
 - [Steam](https://store.steampowered.com/about/)
@@ -513,9 +512,12 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Adguard](https://adguard.com/en/adguard-windows/overview.html)
 - [Total Uninstall](https://www.423down.com/6178.html)
 - [UU远程](https://uuyc.163.com/)
+- [Arke](https://github.com/Koimsurai/Arke/releases)
+- [Argus](https://github.com/Ray-lea/Argus/releases)
 
 ## Software List(Optional)
 
+- [Everything](https://www.voidtools.com/zh-cn/downloads/)
 - [Photon Studio](https://tenzen.studio/photon/)、~~[Adobe software series](https://weibo.com/1112829033)~~、~~[PhotoCraft](https://github.com/storytold/photocraft/releases)~~
 - [aria2](https://github.com/aria2/aria2/releases)
 - [WinSW](https://github.com/winsw/winsw/releases)
@@ -537,8 +539,6 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy/releases)
 - [Tools3000](https://github.com/yuan278501381/Tools3000/releases) `鼠标跟随录制插件很好用`
 - [什锦铺](https://github.com/ch6vip/novel-sound)
-- [Arke](https://github.com/Koimsurai/Arke/releases)
-- [Argus](https://github.com/Ray-lea/Argus/releases)
 - [ZeroHook](https://github.com/GS-ZeroHook/ZeroHook/releases)
 
 #### Device Information
@@ -648,7 +648,6 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Adguard](https://adguard.com/en/adguard-browser-extension/overview.html)
 - [SingleFile](https://github.com/gildas-lormeau/SingleFile)
 - [EditThisCookie](https://github.com/YoeriW/Edit-This-Cookie)
-- [Stylus](https://github.com/openstyles/stylus)
 - [Dark Reader](https://github.com/darkreader/darkreader/releases)
 - [cat-catch](https://github.com/xifangczy/cat-catch)
 - [Tampermonkey](https://chromewebstore.google.com/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo)
@@ -672,6 +671,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 #### Not Using
 
 - ~~[FeHelper](https://github.com/zxlie/FeHelper)~~
+- ~~[Stylus](https://github.com/openstyles/stylus)~~
 
 <details><summary>字体及美化</summary>
 
