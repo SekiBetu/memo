@@ -513,7 +513,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Adguard](https://adguard.com/en/adguard-windows/overview.html)
 - [Total Uninstall](https://www.423down.com/6178.html)
 - [UU远程](https://uuyc.163.com/)
-- [Arke](https://github.com/Koimsurai/Arke/releases)
+- [Arke](https://github.com/Koimsurai/Arke/releases)、[rustyfiles](https://github.com/gelenmedya/rustyfiles/releases)
 - [Argus](https://github.com/Ray-lea/Argus/releases)
 
 ## Software List(Optional)
