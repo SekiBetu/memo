@@ -577,6 +577,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [magpie](https://github.com/yetone/magpie/releases)
 - [fastctx](https://github.com/yc-duan/fastctx)
 - [agy-fast](https://github.com/INK-Q/agy-fast/)
+- [Cua Driver](https://github.com/trycua/cua) `irm https://cua.ai/driver/install.ps1 | iex`
 
 ## Developer Tools (Hardware)
 
