@@ -534,6 +534,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit/releases)
 - [Audacity](https://github.com/audacity/audacity/releases)
 - [Sysinternals](https://learn.microsoft.com/zh-cn/sysinternals/downloads/)
+- [WinDbg](https://apps.microsoft.com/detail/9pgjgd53tn86?hl=zh-CN&gl=US)
 - [ICAT](https://www.nvidia.cn/geforce/technologies/icat/)
 - [Craft Anything](https://github.com/storytold/craft-anything)
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy/releases)
