@@ -583,7 +583,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 
 #### 电子开发
 
-- [SolidWorks](https://www.423down.com/16519.html)、[FreeCAD](https://github.com/FreeCAD/FreeCAD/releases)、[RealViewOn](https://github.com/ianalexis/Real-View-On-Releases/releases)、[大国工匠(迈迪)](https://www.global-dsc.cn/dggj)、~~[沐风工具箱](https://www.mfcad.com/solidworks/mufenggongjuxiang/)~~
+- [SolidWorks](https://www.423down.com/16519.html)、[FreeCAD](https://github.com/FreeCAD/FreeCAD/releases)、[Sculta](https://github.com/wrong-nebula/sculta/releases)、[RealViewOn](https://github.com/ianalexis/Real-View-On-Releases/releases)、[大国工匠(迈迪)](https://www.global-dsc.cn/dggj)、~~[沐风工具箱](https://www.mfcad.com/solidworks/mufenggongjuxiang/)~~
 - [Altium Designer](https://www.yutu.cn/softhtml/showsoft_6730.html)、[KiCad](https://github.com/KiCad/kicad-source-mirror/releases/)、[嘉立创EDA](https://lceda.cn/)
 - [STM32CubeMX](https://www.st.com.cn/zh/development-tools/stm32cubemx.html)
 - [Keil uVision 5](https://www.keil.com/update/rvmdk.asp)
