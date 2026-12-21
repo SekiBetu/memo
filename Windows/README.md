@@ -476,7 +476,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [微软运行库](https://github.com/abbodi1406/vcredist/releases)、[Official](https://docs.microsoft.com/zh-CN/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 - [Microsoft Edge WebView2](https://developer.microsoft.com/zh-cn/microsoft-edge/webview2?form=MA13LH#download)
 - [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts/releases)
-- [v2rayN](https://github.com/2dust/v2rayN/releases)
+- [v2rayN](https://github.com/2dust/v2rayN/releases)、~~[ProxyBridge](https://github.com/InterceptSuite/ProxyBridge/releases)~~
 - [搜狗输入法](https://pinyin.sogou.com/)
 - [7-Zip](https://www.7-zip.org/)、[NanaZip](https://github.com/M2Team/NanaZip/releases)
 - [Chrome](https://www.google.com/intl/zh-CN/chrome/browser/thankyou.html?platform=win64&standalone=1&statcb=1&installdataindex=defaultbrowser)、[Edge](https://www.microsoft.com/zh-cn/edge/download?form=MA13FJ)
@@ -486,7 +486,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Driver Booster](https://www.423down.com/10421.html)
 - [Intel Graphics Driver](https://www.intel.cn/content/www/cn/zh/download/864990/intel-11th-14th-gen-processor-graphics-windows.html)、[Intel Extreme Tuning Utility](https://www.intel.cn/content/www/cn/zh/download/17881/intel-extreme-tuning-utility-intel-xtu.html)
 - [NVIDIA App](https://www.nvidia.cn/software/nvidia-app/)、[GeForce Drivers](https://www.nvidia.cn/Download/Find.aspx?lang=cn)、[Display Driver Uninstaller](https://www.wagnardsoft.com/display-driver-uninstaller-ddu-)
-- [Realtek High Definition Audio (HDA) Version WHQL](https://www.necacom.net/index.php/realtek/hd-audio-2)、[Realtek-UAD-generic](https://github.com/pal1000/Realtek-UAD-generic)
+- [Realtek High Definition Audio (HDA) Version WHQL](https://www.necacom.net/index.php/realtek/hd-audio-2)、~~[Realtek-UAD-generic](https://github.com/pal1000/Realtek-UAD-generic)~~
 - [Intel Wi-Fi Drivers](https://www.intel.cn/content/www/cn/zh/download/19351/windows-10-and-windows-11-wi-fi-drivers-for-intel-wireless-adapters.html)、[Intel Wireless Bluetooth](https://www.intel.cn/content/www/cn/zh/download/18649/intel-wireless-bluetooth-for-windows-10-and-windows-11.html)
 - [DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer/releases)
 - [OpenHashTab](https://github.com/namazso/OpenHashTab/releases)
@@ -513,12 +513,12 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Adguard](https://adguard.com/en/adguard-windows/overview.html)
 - [Total Uninstall](https://www.423down.com/6178.html)
 - [UU远程](https://uuyc.163.com/)
-- [Arke](https://github.com/Koimsurai/Arke/releases)、[rustyfiles](https://github.com/gelenmedya/rustyfiles/releases)
+- [Arke](https://github.com/Koimsurai/Arke/releases)、~~[rustyfiles](https://github.com/gelenmedya/rustyfiles/releases)~~
 - [Argus](https://github.com/Ray-lea/Argus/releases)
 
 ## Software List(Optional)
 
-- [Photon Studio](https://tenzen.studio/photon/)、~~[Adobe software series](https://weibo.com/1112829033)~~、~~[PhotoCraft](https://github.com/storytold/photocraft/releases)~~
+- [Photon Studio](https://tenzen.studio/photon/)、[Adobe software series](https://weibo.com/1112829033)、[PhotoCraft](https://github.com/storytold/photocraft/releases)
 - [aria2](https://github.com/aria2/aria2/releases)
 - [WinSW](https://github.com/winsw/winsw/releases)
 - [Office Tool Plus](https://github.com/YerongAI/Office-Tool/releases)
@@ -574,10 +574,9 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Npcap](https://npcap.com/#download)
 - [FileZilla Pro](https://www.423down.com/10189.html)
 - [Codex](https://openai.com/zh-Hans-CN/codex/)、[Codex CLI](https://github.com/openai/codex)、~~[OpenChamber](https://github.com/openchamber/openchamber/releases)~~、~~[pi](https://pi.dev/)~~、~~[OpenCode](https://opencode.ai/download)~~、~~[DeepSeek Harness](https://www.deepseek.com/harness/)~~
-- ~~[T3 Code](https://github.com/pingdotgg/t3code)~~、~~[Codeg](https://github.com/spacering-net/codeg/releases)~~
+- ~~[T3 Code](https://github.com/pingdotgg/t3code)、[Codeg](https://github.com/spacering-net/codeg/releases)~~
 - [magpie](https://github.com/yetone/magpie/releases)
 - [fastctx](https://github.com/yc-duan/fastctx)
-- [agy-fast](https://github.com/INK-Q/agy-fast/)
 - [Cua Driver](https://github.com/trycua/cua) `irm https://cua.ai/driver/install.ps1 | iex`
 
 ## Developer Tools (Hardware)
