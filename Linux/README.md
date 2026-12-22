@@ -254,7 +254,7 @@ source ~/.bashrc
 https://nodesource.com/products/distributions
 
 ```shell
-curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -
+curl -fsSL https://deb.nodesource.com/setup_26.x | sudo -E bash -
 sudo apt install -y nodejs
 node -v
 ```
@@ -328,7 +328,7 @@ Architectures: $(dpkg --print-architecture)
 Signed-By: /usr/share/keyrings/php-archive-keyring.gpg
 EOF
 # echo "deb [signed-by=/usr/share/keyrings/php-archive-keyring.gpg] https://packages.sury.org/php/ $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/php.list > /dev/null
-sudo apt update && sudo apt install -y php8.5 php8.5-curl php8.5-fpm php8.5-mbstring
+sudo apt update && sudo apt install -y php8.6 php8.6-curl php8.6-fpm php8.6-mbstring
 ```
 
 </details>
