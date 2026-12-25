@@ -84,29 +84,29 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [JHenTai](https://github.com/jiangtian616/JHenTai/releases)
 
-- [禁漫天堂](https://18comic.vip/stray/)
+- ~~[禁漫天堂](https://18comic.vip/stray/)~~
 
-- [哔咔漫画](https://www.picacomic.com/)
+- ~~[哔咔漫画](https://www.picacomic.com/)~~
 
 - 真果鉴
 
 - [阅读](https://github.com/HapeLee/legado-with-MD3/releases)
 
-- [番茄免费小说](https://www.changdunovel.com/)
+- ~~[番茄免费小说](https://www.changdunovel.com/)~~
 
-- [腾讯动漫](https://ac.qq.com/)
+- ~~[腾讯动漫](https://ac.qq.com/)~~
 
-- [快看漫画](https://www.kkmh.com/webs/download)
+- ~~[快看漫画](https://www.kkmh.com/webs/download)~~
 
 - [什锦铺](https://github.com/ch6vip/novel-sound)
 
-- [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park/releases)
+- ~~[Hentai-Park](https://github.com/twobirdsfly/Hentai-Park/releases)~~
 
 ## 视频直播
 
 - [哔哩哔哩](https://app.bilibili.com/)
 
-- [YouTube](https://play.google.com/store/apps/details?id=com.google.android.youtube)
+- ~~[YouTube](https://play.google.com/store/apps/details?id=com.google.android.youtube)~~
 
 - [抖音](https://www.douyin.com/)
 
@@ -118,7 +118,7 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [斗鱼](https://www.douyu.com/client)
 
-- [虎牙直播](https://www.huya.com/download/)
+- ~~[虎牙直播](https://www.huya.com/download/)~~
 
 - 动漫共和国
 
@@ -162,13 +162,13 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [X(Twitter)](https://play.google.com/store/apps/details?id=com.twitter.android)
 
-- [微博](https://c.weibo.cn/)
+- ~~[微博](https://c.weibo.cn/)~~
 
 - [Instagram](https://play.google.com/store/apps/details?id=com.instagram.android)
 
-- [小红书](https://www.xiaohongshu.com/download)
+- ~~[小红书](https://www.xiaohongshu.com/download)~~
 
-- [知乎](https://www.zhihu.com/app/)
+- ~~[知乎](https://www.zhihu.com/app/)~~
 
 ## 存储下载
 
@@ -182,9 +182,9 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [高德地图](https://mobile.amap.com/)
 
-- [百度地图](https://map.baidu.com/zt/client/index/)
+- ~~[百度地图](https://map.baidu.com/zt/client/index/)~~
 
-- [Google Maps](https://play.google.com/store/apps/details?id=com.google.android.apps.maps)
+- ~~[Google Maps](https://play.google.com/store/apps/details?id=com.google.android.apps.maps)~~
 
 - [交管 12123](https://122.gov.cn/)
 
@@ -296,7 +296,7 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [v2rayNG](https://github.com/2dust/v2rayNG/releases)
 
-- [VPNHotspot](https://github.com/Mygod/VPNHotspot/releases)
+- ~~[VPNHotspot](https://github.com/Mygod/VPNHotspot/releases)~~
 
 - [Termius](https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client)
 
