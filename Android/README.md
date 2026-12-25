@@ -418,4 +418,4 @@ https://github.com/keiyoushi/extensions/raw/repo/index.pb
 
 - [Nightmare Mobile](https://github.com/AbrahamPaulJ/nightmare-mobile/releases)
 
-- ~~Kroma~~
+- Metheus-Qing(Kroma)
