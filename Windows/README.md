@@ -478,7 +478,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts/releases)
 - [v2rayN](https://github.com/2dust/v2rayN/releases)、~~[ProxyBridge](https://github.com/InterceptSuite/ProxyBridge/releases)~~
 - [搜狗输入法](https://pinyin.sogou.com/)
-- [7-Zip](https://www.7-zip.org/)、[NanaZip](https://github.com/M2Team/NanaZip/releases)
+- [7-Zip](https://www.7-zip.org/)、[NanaZip](https://github.com/M2Team/NanaZip/releases)、[HatchZip(只占用解压后空间大小)](https://github.com/xevrion/hatchzip/releases)
 - [Chrome](https://www.google.com/intl/zh-CN/chrome/browser/thankyou.html?platform=win64&standalone=1&statcb=1&installdataindex=defaultbrowser)、[Edge](https://www.microsoft.com/zh-cn/edge/download?form=MA13FJ)
 - [Winc](https://github.com/DEEIX-AI/Winc/releases)、~~[Visual Studio Code](https://code.visualstudio.com/)~~
 - [火绒](https://www.huorong.cn/person5.html)
@@ -511,7 +511,7 @@ ffmpeg -i "concat:video.ts" -i audio.m4a -c copy -bsf:a aac_adtstoasc output.mp4
 - [Internet Download Manager](https://www.internetdownloadmanager.com/download.html)、~~[Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager/releases)~~
 - [Adguard](https://adguard.com/en/adguard-windows/overview.html)
 - [Total Uninstall](https://www.423down.com/6178.html)
-- [UU远程](https://uuyc.163.com/)
+- [UU远程](https://uuyc.163.com/)、[RustDesk](https://github.com/rustdesk/rustdesk/releases)
 - [Arke](https://github.com/Koimsurai/Arke/releases)、~~[rustyfiles](https://github.com/gelenmedya/rustyfiles/releases)~~
 - [Argus](https://github.com/Ray-lea/Argus/releases)
 
